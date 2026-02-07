@@ -1,0 +1,2 @@
+"Face: (' _ ')" 
+"Another face: (. _ .)" 
